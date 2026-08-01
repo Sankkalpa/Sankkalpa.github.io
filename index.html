@@ -1,40 +1,103 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Name</title>
-</head>
+    <meta name="description" content="Academic portfolio of Sankalpa Pokharel, a Computer Science Ph.D. candidate researching high-performance similarity search, heterogeneous systems, and spatial data systems.">
+    <meta name="theme-color" content="#f5f3ee">
+    <title>Sankalpa Pokharel | Computer Science Researcher</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;600;700&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header class="site-header">
+        <a class="wordmark" href="#top" aria-label="Sankalpa Pokharel, home">Sankalpa Pokharel</a>
+        <nav aria-label="Primary navigation">
+          <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#teaching">Teaching</a>
+        </nav>
+      </header>
 
-<body>
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Missouri S&amp;T · High-Performance Computing Lab</p>
+          <h1>Ph.D. Candidate in Computer Science</h1>
+          <p class="hero-summary">High-performance similarity search across heterogeneous systems—from GPUs and distributed clusters to DPU SmartNICs—for large-scale spatial data.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#research">View research <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="assets/Sankalpa_Pokharel_CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="compute-graphic" aria-label="Abstract quadtree and parallel computing illustration">
+          <div class="binary binary-one">0&nbsp; 1&nbsp; 0&nbsp; 1&nbsp; 1&nbsp; 0</div>
+          <div class="binary binary-two">1&nbsp; 0&nbsp; 1&nbsp; 0&nbsp; 0&nbsp; 1</div>
+          <div class="matrix-dots"></div>
+          <div class="quadtree" aria-hidden="true">
+            <span class="cell cell-0"></span><span class="cell cell-1"></span><span class="cell cell-2"></span><span class="cell cell-3"></span><span class="cell cell-4"></span><span class="cell cell-5"></span><span class="cell cell-6"></span><span class="cell cell-7"></span><span class="cell cell-8"></span><span class="cell cell-9"></span><span class="cell cell-10"></span><span class="cell cell-11"></span><span class="cell cell-12"></span>
+            <span class="path path-blue"></span><span class="path path-teal"></span>
+            <span class="node node-a"></span><span class="node node-b"></span><span class="node node-c"></span><span class="node node-d"></span>
+          </div>
+          <div class="lanes" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="gpu-grid" aria-hidden="true"></div>
+        </div>
+      </section>
 
-    <h1>Your Name</h1>
+      <section class="signal-strip" aria-label="Highlights">
+        <div><span class="signal-icon">26</span><p><strong>ICPP ’26</strong><small>Accepted paper</small></p></div>
+        <div><span class="signal-icon teal">25</span><p><strong>SIGSPATIAL ’25</strong><small>PolyMinHash</small></p></div>
+      </section>
 
-    <p>Ph.D. Student in Computer Science</p>
+      <section class="intro section-shell" id="about">
+        <div class="section-kicker"><span>About</span><span>01</span></div>
+        <div class="intro-grid">
+          <h2>I design fast data systems where algorithms meet hardware.</h2>
+          <div>
+            <p>I am a Computer Science Ph.D. candidate at Missouri University of Science and Technology, advised by Dr. Satish Puri. My work explores how modern parallel hardware can make large-scale similarity search and spatial analytics faster and more practical.</p>
+            <p>I build and evaluate systems across multicore CPUs, NVIDIA GPUs, distributed clusters, and BlueField DPU SmartNICs. This includes DOCA/DPA programming and both on-path and off-path query processing.</p>
+          </div>
+        </div>
+      </section>
 
-    <h2>About Me</h2>
-    <p>
-        I am a researcher interested in high-performance computing,
-        GPUs, similarity search, and spatial computing.
-    </p>
+      <section class="research section-shell" id="research">
+        <div class="section-heading"><div><p class="section-label">Research</p><h2>Systems for searching complex data at scale.</h2></div><p>My research connects algorithm design, parallel implementation, and careful performance analysis.</p></div>
+        <div class="research-grid">
+          <article class="research-card"><div class="card-top"><span>01</span><span>↗</span></div><h3>Scalable Similarity Search</h3><p>Algorithms and systems for exact and approximate search over high-dimensional, sparse, and weighted data.</p><ul><li>Prefix filtering</li><li>Top-k search</li><li>ANNS</li></ul></article>
+          <article class="research-card"><div class="card-top"><span>02</span><span>↗</span></div><h3>Heterogeneous Systems &amp; Acceleration</h3><p>Parallel query processing across multicore CPUs, GPUs, distributed clusters, and DPU SmartNICs, including on-path and off-path acceleration.</p><ul><li>CUDA</li><li>MPI</li><li>DOCA / DPA</li></ul></article>
+          <article class="research-card"><div class="card-top"><span>03</span><span>↗</span></div><h3>Spatial Data Systems</h3><p>Compact spatial representations and fast similarity methods for polygonal and geospatial workloads.</p><ul><li>Quadtrees</li><li>Spatial joins</li><li>Sketching</li></ul></article>
+        </div>
+      </section>
 
-    <h2>Research</h2>
-    <ul>
-        <li>High-Performance Similarity Search</li>
-        <li>GPU Computing</li>
-        <li>Spatial Data Processing</li>
-    </ul>
+      <section class="publications section-shell" id="publications">
+        <div class="section-kicker"><span>Selected publications</span><span>02</span></div>
+        <div class="publication-list">
+          <a class="publication" href="https://scholar.google.com/citations?hl=en&amp;user=gXQXoTMAAAAJ" target="_blank" rel="noopener noreferrer"><div class="pub-marker"><span>2026</span></div><div class="pub-body"><p class="pub-venue">ICPP ’26 · Accepted</p><h3>Parallel Prefix Filter Search for Weighted Jaccard Similarity</h3><p class="pub-authors">Sankalpa Pokharel and Satish Puri</p><p class="pub-description">A scalable prefix-filtering framework spanning multicore, multi-GPU, and distributed execution for weighted similarity search.</p></div><span class="pub-arrow">↗</span></a>
+          <a class="publication" href="https://doi.org/10.1145/3748636.3762767" target="_blank" rel="noopener noreferrer"><div class="pub-marker teal"><span>2025</span></div><div class="pub-body"><p class="pub-venue">ACM SIGSPATIAL ’25</p><h3>PolyMinHash: Efficient Area-Based MinHashing of Polygons for Approximate Nearest Neighbor Search</h3><p class="pub-authors">Alima Subedi, Sankalpa Pokharel, and Satish Puri</p><p class="pub-description">A two-dimensional MinHashing method that creates compact, similarity-preserving signatures directly from polygon areas.</p></div><span class="pub-arrow">↗</span></a>
+        </div>
+        <a class="text-link" href="https://scholar.google.com/citations?hl=en&amp;user=gXQXoTMAAAAJ" target="_blank" rel="noopener noreferrer">View Google Scholar profile <span>↗</span></a>
+      </section>
 
-    <h2>Publications</h2>
-    <ul>
-        <li>Paper 1</li>
-        <li>Paper 2</li>
-    </ul>
+      <section class="experience section-shell" id="experience">
+        <div class="experience-heading"><p class="section-label">Experience</p><h2>Research grounded in implementation.</h2></div>
+        <div class="timeline">
+          <article class="timeline-item"><span class="timeline-index">01</span><p class="timeline-period">Aug 2024 — Present</p><div><h3>Graduate Research Assistant</h3><p class="timeline-place">High-Performance Computing Lab · Missouri S&amp;T</p><p class="timeline-copy">Designing parallel similarity-search and spatial-data systems across CPUs, GPUs, distributed clusters, and BlueField DPU SmartNICs, with on-path and off-path query-processing research.</p></div></article>
+          <article class="timeline-item"><span class="timeline-index">02</span><p class="timeline-period">2025</p><div><h3>Student Volunteer</h3><p class="timeline-place">SC25 · St. Louis, Missouri</p><p class="timeline-copy">Supported the international high-performance computing community at the annual Supercomputing Conference.</p></div></article>
+        </div>
+      </section>
 
-    <h2>Contact</h2>
-    <p>
-        <a href="https://github.com/YOUR-USERNAME">GitHub</a>
-    </p>
+      <section class="teaching section-shell" id="teaching">
+        <div><p class="section-label">Teaching</p><h2>Helping students build a strong foundation in computing.</h2></div>
+        <div class="teaching-card"><span class="course-code">CS 1580</span><div><h3>Introduction to Programming</h3><p>Lab Instructor · Missouri S&amp;T</p></div><p class="teaching-copy">Guiding students through programming fundamentals, debugging, problem decomposition, and practical lab work.</p></div>
+      </section>
 
-</body>
+      <section class="contact section-shell" id="contact">
+        <div class="contact-grid"><div><p class="section-label">Contact</p><h2>Let’s talk about scalable search and heterogeneous high-performance systems.</h2></div><div class="contact-actions"><a class="contact-email" href="mailto:sp5rt@mst.edu">sp5rt@mst.edu <span>↗</span></a><p>Computer Science · Missouri University of Science and Technology · Rolla, Missouri</p><div class="profile-links"><a href="https://scholar.google.com/citations?hl=en&amp;user=gXQXoTMAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a><a href="https://orcid.org/0009-0004-6858-5428" target="_blank" rel="noopener noreferrer">ORCID ↗</a><a href="https://dblp.org/pid/423/5341.html" target="_blank" rel="noopener noreferrer">DBLP ↗</a></div></div></div>
+      </section>
+
+      <footer><a class="wordmark" href="#top">Sankalpa Pokharel</a><p>© <span id="year">2026</span> · Ph.D. Candidate · Heterogeneous systems · Spatial data systems</p><a href="#top">Back to top ↑</a></footer>
+    </main>
+  </body>
 </html>
